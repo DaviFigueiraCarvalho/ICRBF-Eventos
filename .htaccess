@@ -1,3 +1,8 @@
 <Files ".env">
     Require all denied
 </Files>
+
+# painel.<dominio> abre o admin direto na raiz
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^painel\. [NC]
+RewriteRule ^$ admin.php [L]
